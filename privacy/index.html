@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Marshall VPN — Privacy Policy</title>
-<meta name="description" content="How Marshall VPN handles information: no sign-up, no activity logs, what we keep for each account, ads and purchases.">
+<meta name="description" content="How Marshall VPN handles information: no activity logs, optional sign-in with Apple or Google, what we keep for each account, ads and purchases.">
 <link rel="canonical" href="https://appmarshall.com/privacy/">
 <meta name="theme-color" content="#0D0D14">
 <link rel="icon" type="image/png" href="../assets/logo.png">
@@ -114,18 +114,18 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
         <div id="en" class="content-block active">
             <div class="logo">Marshall VPN</div>
             <div class="subtitle">Privacy Policy</div>
-            <div class="updated">Last updated: November 4, 2026</div>
+            <div class="updated">Last updated: December 11, 2026</div>
 
             <h2>1. Who we are</h2>
             <p>Marshall VPN is an app for iOS and Android developed by <strong>Marshall Relay Limited</strong>, a company incorporated in Hong Kong (company no. 80211853). We operate the Marshall VPN servers and are responsible for the information described in this policy. This policy applies only to Marshall VPN; our other apps and our websites are covered by our <a href="https://marshallbe.online/privacy/">general Privacy Policy</a>.</p>
 
             <h2>2. In short</h2>
             <div class="highlight-box">
-                <p><strong>No sign-up and no logs of what you do.</strong> We don&apos;t ask for your name, email or phone number, and we don&apos;t record the sites you visit, your DNS queries, the content of your traffic or your IP address. For each account we keep only what is needed to run the service. Ads in the free version come from Google AdMob, and payments are handled by Apple and Google.</p>
+                <p><strong>No logs of what you do, and no sign-up required.</strong> We don&apos;t record the sites you visit, your DNS queries, the content of your traffic or your IP address. We don&apos;t ask for your name, email or phone number; signing in with Apple or Google is optional and only restores your purchased time on all your devices. For each account we keep only what is needed to run the service. Ads in the free version come from Google AdMob, and payments are handled by Apple and Google.</p>
             </div>
 
             <h2>3. Your account</h2>
-            <p>Marshall VPN works without registration. When you first open the app, it creates an identifier on your device: on iPhone and iPad it is a random identifier stored in the Keychain; on Android it is derived on the device from the system&apos;s app-specific Android ID (the Android ID itself never leaves your device). The app sends this identifier to our server, which creates a pseudonymous account named after a hash of it (for example, <code>app_1a2b3c4d5e6f</code>) and issues your access keys.</p>
+            <p>Marshall VPN works without registration; signing in is optional (see below). When you first open the app, it creates an identifier on your device: on iPhone and iPad it is a random identifier stored in the Keychain; on Android it is derived on the device from the system&apos;s app-specific Android ID (the Android ID itself never leaves your device). The app sends this identifier to our server, which creates a pseudonymous account named after a hash of it (for example, <code>app_1a2b3c4d5e6f</code>) and issues your access keys.</p>
             <p>For each account we store:</p>
             <ul>
                 <li>the account name and the access keys issued to it;</li>
@@ -136,10 +136,11 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
                 <li>if you use “Add device”, the devices linked to your plan: a code derived from each device&apos;s identifier, the device name (“Device 1”, “Device 2” and so on; you can rename it) and when it was added or removed.</li>
             </ul>
             <p>On Android, when an account is created, the app also sends a Google Play Integrity token. Google confirms to us that the request comes from a genuine copy of the app installed from Google Play; we use this only to prevent abuse.</p>
+            <p><strong>Optional sign-in.</strong> You can use Marshall VPN without signing in. If you choose to sign in — with Apple on iPhone and iPad or with Google on Android — your purchased time is restored and shared across all your devices. Apple or Google gives the app an identifier for you; our server stores only a one-way hash of it. With Apple, the app does not request your name or email address. Google includes them in its sign-in token, but our server reads only the identifier and does not store or log the rest. For a signed-in account we store the hashed identifier, which of your devices&apos; accounts are linked to it, the sign-in sessions on your devices, when it was created and last used, records of paid time moved between your accounts and, for Sign in with Apple, a token from Apple that lets us revoke the sign-in when you delete the account. You can sign out or delete the account in the app at any time; this does not end the VPN access on your device.</p>
 
             <h2>4. What we do not collect</h2>
             <ul>
-                <li>Your name, email address, phone number, Apple ID or Google account.</li>
+                <li>Your name, email address or phone number. If you sign in with Apple or Google, we keep only a one-way hash of the identifier they give the app, not your Apple ID or Google account details.</li>
                 <li>The websites and apps you use through the VPN, your DNS queries or the content of your traffic.</li>
                 <li>Your IP address: our VPN servers and our API do not store it.</li>
                 <li>Your location, contacts, photos, camera or microphone.</li>
@@ -162,7 +163,7 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
             <p>Plans for 1, 3, 6 or 12 months are one-time in-app purchases through the App Store or Google Play and do not renew automatically. Payment is processed by Apple or Google. After a purchase, the app sends us the store&apos;s transaction token and the product ID so that we can add the time to your account; we keep them to make sure each purchase is credited once. We never receive your card details, Apple ID or Google account.</p>
 
             <h2>8. On your device</h2>
-            <p>Your access key and account link are stored in the iOS Keychain or in Android&apos;s encrypted storage (backed by the Android Keystore). Settings such as your chosen location and language, and a cached server list, are kept in the app&apos;s private storage. Reminders before your time runs out are local notifications created on your device; the Live Activity on iPhone and the VPN notification on Android are also shown locally. Deleting the app deletes this data. On iPhone and iPad the identifier in the Keychain can remain after the app is deleted, so reinstalling restores the same account.</p>
+            <p>Your access key, account link and, if you sign in, your sign-in session are stored in the iOS Keychain or in Android&apos;s encrypted storage (backed by the Android Keystore). Settings such as your chosen location and language, and a cached server list, are kept in the app&apos;s private storage. Reminders before your time runs out are local notifications created on your device; the Live Activity on iPhone and the VPN notification on Android are also shown locally. Deleting the app deletes this data. On iPhone and iPad the identifier in the Keychain can remain after the app is deleted, so reinstalling restores the same account.</p>
 
             <h2>9. Feedback and diagnostics</h2>
             <p>If you send feedback from the app, only the text you type is sent. It is forwarded to our support chat in Telegram without your account name or device details.</p>
@@ -172,10 +173,10 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
             <p>If you get access through our Telegram bot <a href="https://t.me/MarshallVPNBot" target="_blank" rel="noopener">@MarshallVPNbot</a>, we use your Telegram user ID (the account is named <code>tg_</code> followed by it), your access period and payment status to issue and extend access. Telegram processes your messages under its own privacy policy.</p>
 
             <h2>11. Who we share information with</h2>
-            <p>We do not sell personal information or share it for others&apos; advertising. We share information only with Google (ads, Play Integrity, Google Play purchases), Apple (App Store purchases), the hosting providers that run our servers and API, Cloudflare (delivers part of our service), Telegram (feedback and the bot) and authorities where the law requires it.</p>
+            <p>We do not sell personal information or share it for others&apos; advertising. We share information only with Google (ads, Play Integrity, Google Play purchases, Sign in with Google), Apple (App Store purchases, Sign in with Apple), the hosting providers that run our servers and API, Cloudflare (delivers part of our service), Telegram (feedback and the bot) and authorities where the law requires it.</p>
 
             <h2>12. Where data is kept and for how long</h2>
-            <p>Our API and account database run in Germany. VPN servers are in Germany, Finland, Sweden, the Netherlands, Switzerland, the United Kingdom, Belgium, Italy, Spain, the United States, Canada, Japan, Singapore and Hong Kong. Account data is kept while the account exists, including after its time runs out, so that you can continue later. Backups of the account database are kept for up to 30 days. To delete your account, email us; delete the app first, because otherwise it creates a new account the next time it starts.</p>
+            <p>Our API and account database run in Germany. VPN servers are in Germany, Finland, Sweden, the Netherlands, Switzerland, the United Kingdom, Belgium, Italy, Spain, the United States, Canada, Japan, Singapore and Hong Kong. Account data is kept while the account exists, including after its time runs out, so that you can continue later. Backups of the account database are kept for up to 30 days. If you signed in, you can delete the sign-in account in the app: we delete it and its links to your devices from our server and, for Sign in with Apple, revoke the app&apos;s access to your sign-in. To delete the VPN account itself, email us; delete the app first, because otherwise it creates a new account the next time it starts.</p>
 
             <h2>13. Children</h2>
             <p>Marshall VPN is not directed at children under 13, and we do not knowingly collect information from them. If you believe a child has used the app and want their account deleted, contact us.</p>
@@ -198,18 +199,18 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
         <div id="ru" class="content-block">
             <div class="logo">Marshall VPN</div>
             <div class="subtitle">Политика конфиденциальности</div>
-            <div class="updated">Последнее обновление: 4 ноября 2026 г.</div>
+            <div class="updated">Последнее обновление: 11 декабря 2026 г.</div>
 
             <h2>1. Кто мы</h2>
             <p>Marshall VPN — приложение для iOS и Android, которое разрабатывает <strong>Marshall Relay Limited</strong>, компания, зарегистрированная в Гонконге (номер компании 80211853). Мы управляем серверами Marshall VPN и отвечаем за данные, описанные в этой политике. Политика относится только к Marshall VPN; наши другие приложения и сайты описаны в <a href="https://marshallbe.online/privacy/">общей политике конфиденциальности</a>.</p>
 
             <h2>2. Коротко</h2>
             <div class="highlight-box">
-                <p><strong>Без регистрации и без журналов того, что вы делаете.</strong> Мы не спрашиваем имя, почту или телефон и не записываем, какие сайты вы открываете, ваши DNS-запросы, содержимое трафика и ваш IP-адрес. Для каждого аккаунта храним только то, что нужно для работы сервиса. Реклама в бесплатной версии — от Google AdMob, оплату обрабатывают Apple и Google.</p>
+                <p><strong>Без журналов того, что вы делаете, и без обязательной регистрации.</strong> Мы не записываем, какие сайты вы открываете, ваши DNS-запросы, содержимое трафика и ваш IP-адрес. Мы не спрашиваем имя, почту или телефон; вход через Apple или Google необязателен и нужен только для того, чтобы купленное время было на всех ваших устройствах. Для каждого аккаунта храним только то, что нужно для работы сервиса. Реклама в бесплатной версии — от Google AdMob, оплату обрабатывают Apple и Google.</p>
             </div>
 
             <h2>3. Ваш аккаунт</h2>
-            <p>Marshall VPN работает без регистрации. При первом запуске приложение создаёт идентификатор на устройстве: на iPhone и iPad — случайный идентификатор в Keychain, на Android — производный от системного Android ID приложения, он вычисляется на устройстве (сам Android ID с устройства не уходит). Приложение отправляет этот идентификатор на наш сервер, который создаёт псевдонимный аккаунт с именем из хеша идентификатора (например, <code>app_1a2b3c4d5e6f</code>) и выдаёт ключи доступа.</p>
+            <p>Marshall VPN работает без регистрации; вход необязателен (см. ниже). При первом запуске приложение создаёт идентификатор на устройстве: на iPhone и iPad — случайный идентификатор в Keychain, на Android — производный от системного Android ID приложения, он вычисляется на устройстве (сам Android ID с устройства не уходит). Приложение отправляет этот идентификатор на наш сервер, который создаёт псевдонимный аккаунт с именем из хеша идентификатора (например, <code>app_1a2b3c4d5e6f</code>) и выдаёт ключи доступа.</p>
             <p>Для каждого аккаунта мы храним:</p>
             <ul>
                 <li>имя аккаунта и выданные ему ключи доступа;</li>
@@ -220,10 +221,11 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
                 <li>если вы пользуетесь «Добавить устройство» — устройства вашего тарифа: код, вычисленный из идентификатора устройства, название («Устройство 1», «Устройство 2» и так далее; его можно изменить) и когда устройство добавлено или отключено.</li>
             </ul>
             <p>На Android при создании аккаунта приложение также отправляет токен Google Play Integrity. Google подтверждает нам, что запрос пришёл от настоящей копии приложения, установленной из Google Play; мы используем это только для защиты от злоупотреблений.</p>
+            <p><strong>Необязательный вход.</strong> Пользоваться Marshall VPN можно без входа. Если вы решите войти — через Apple на iPhone и iPad или через Google на Android, — купленное время восстановится и будет общим для всех ваших устройств. Apple или Google передаёт приложению ваш идентификатор; наш сервер хранит только его необратимый хеш. При входе через Apple приложение не запрашивает имя и почту. Google включает их в токен входа, но наш сервер берёт из него только идентификатор, а остальное не сохраняет и не пишет в журналы. Для аккаунта входа мы храним хеш идентификатора, какие аккаунты ваших устройств к нему привязаны, сеансы входа на ваших устройствах, когда аккаунт создан и когда использовался последний раз, записи о переносе оплаченного времени между вашими аккаунтами, а при входе через Apple — токен Apple, который позволяет отозвать вход при удалении аккаунта. Выйти или удалить аккаунт можно в приложении в любой момент; VPN на устройстве при этом продолжает работать.</p>
 
             <h2>4. Что мы не собираем</h2>
             <ul>
-                <li>Имя, адрес почты, номер телефона, Apple ID или аккаунт Google.</li>
+                <li>Имя, адрес почты и номер телефона. Если вы входите через Apple или Google, мы храним только необратимый хеш идентификатора, который они передают приложению, — не ваш Apple ID и не данные аккаунта Google.</li>
                 <li>Сайты и приложения, которыми вы пользуетесь через VPN, ваши DNS-запросы и содержимое трафика.</li>
                 <li>Ваш IP-адрес: наши VPN-серверы и API его не хранят.</li>
                 <li>Местоположение, контакты, фото, камеру и микрофон.</li>
@@ -246,7 +248,7 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
             <p>Тарифы на 1, 3, 6 или 12 месяцев — разовые покупки в App Store или Google Play, они не продлеваются автоматически. Оплату обрабатывает Apple или Google. После покупки приложение передаёт нам токен транзакции магазина и идентификатор продукта, чтобы добавить время к аккаунту; мы храним их, чтобы каждая покупка засчитывалась один раз. Данные карты, Apple ID и аккаунт Google мы не получаем.</p>
 
             <h2>8. На вашем устройстве</h2>
-            <p>Ключ доступа и ссылка аккаунта хранятся в Keychain на iOS и в зашифрованном хранилище Android (на основе Android Keystore). Настройки — выбранная локация, язык — и кэш списка серверов хранятся в закрытом хранилище приложения. Напоминания о том, что время заканчивается, — локальные уведомления, созданные на устройстве; Live Activity на iPhone и уведомление VPN на Android тоже показываются локально. При удалении приложения эти данные удаляются. На iPhone и iPad идентификатор в Keychain может сохраниться после удаления приложения, поэтому после переустановки вернётся тот же аккаунт.</p>
+            <p>Ключ доступа, ссылка аккаунта и, если вы вошли, сеанс входа хранятся в Keychain на iOS и в зашифрованном хранилище Android (на основе Android Keystore). Настройки — выбранная локация, язык — и кэш списка серверов хранятся в закрытом хранилище приложения. Напоминания о том, что время заканчивается, — локальные уведомления, созданные на устройстве; Live Activity на iPhone и уведомление VPN на Android тоже показываются локально. При удалении приложения эти данные удаляются. На iPhone и iPad идентификатор в Keychain может сохраниться после удаления приложения, поэтому после переустановки вернётся тот же аккаунт.</p>
 
             <h2>9. Отзывы и диагностика</h2>
             <p>Если вы отправляете отзыв из приложения, уходит только текст, который вы написали. Он пересылается в наш чат поддержки в Telegram без имени аккаунта и сведений об устройстве.</p>
@@ -256,10 +258,10 @@ code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-rad
             <p>Если вы получаете доступ через наш Telegram-бот <a href="https://t.me/MarshallVPNBot" target="_blank" rel="noopener">@MarshallVPNbot</a>, мы используем ваш идентификатор пользователя Telegram (аккаунт называется <code>tg_</code> и этот номер), срок доступа и статус оплаты, чтобы выдавать и продлевать доступ. Ваши сообщения Telegram обрабатывает по своей политике конфиденциальности.</p>
 
             <h2>11. Кому мы передаём данные</h2>
-            <p>Мы не продаём персональные данные и не передаём их для чужой рекламы. Передаём их только Google (реклама, Play Integrity, покупки в Google Play), Apple (покупки в App Store), хостинг-провайдерам, у которых работают наши серверы и API, Cloudflare (доставляет часть нашего сервиса), Telegram (отзывы и бот), а также органам власти, когда этого требует закон.</p>
+            <p>Мы не продаём персональные данные и не передаём их для чужой рекламы. Передаём их только Google (реклама, Play Integrity, покупки в Google Play, вход через Google), Apple (покупки в App Store, вход через Apple), хостинг-провайдерам, у которых работают наши серверы и API, Cloudflare (доставляет часть нашего сервиса), Telegram (отзывы и бот), а также органам власти, когда этого требует закон.</p>
 
             <h2>12. Где и сколько хранятся данные</h2>
-            <p>Наш API и база аккаунтов работают в Германии. VPN-серверы находятся в Германии, Финляндии, Швеции, Нидерландах, Швейцарии, Великобритании, Бельгии, Италии, Испании, США, Канаде, Японии, Сингапуре и Гонконге. Данные аккаунта хранятся, пока аккаунт существует, в том числе после окончания времени — чтобы вы могли продолжить позже. Резервные копии базы аккаунтов хранятся до 30 дней. Чтобы удалить аккаунт, напишите нам; сначала удалите приложение — иначе при следующем запуске оно создаст новый аккаунт.</p>
+            <p>Наш API и база аккаунтов работают в Германии. VPN-серверы находятся в Германии, Финляндии, Швеции, Нидерландах, Швейцарии, Великобритании, Бельгии, Италии, Испании, США, Канаде, Японии, Сингапуре и Гонконге. Данные аккаунта хранятся, пока аккаунт существует, в том числе после окончания времени — чтобы вы могли продолжить позже. Резервные копии базы аккаунтов хранятся до 30 дней. Если вы входили, аккаунт входа можно удалить в приложении: мы удалим его и его связи с вашими устройствами с нашего сервера, а для входа через Apple отзовём доступ приложения ко входу. Чтобы удалить сам VPN-аккаунт, напишите нам; сначала удалите приложение — иначе при следующем запуске оно создаст новый аккаунт.</p>
 
             <h2>13. Дети</h2>
             <p>Marshall VPN не предназначен для детей младше 13 лет, и мы сознательно не собираем их данные. Если вы считаете, что приложением пользовался ребёнок, и хотите удалить его аккаунт, напишите нам.</p>
