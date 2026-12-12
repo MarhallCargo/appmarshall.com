@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marshall VPN — Delete your account</title>
+<meta name="description" content="How to delete your Marshall VPN sign-in account in the app or by email, what is deleted and what is kept.">
+<link rel="canonical" href="https://appmarshall.com/delete-account/">
+<meta name="theme-color" content="#0D0D14">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0C0C14;--bg-alt:#101018;--surface:rgba(255,255,255,0.055);--border:rgba(255,255,255,0.07);
+  --border-light:rgba(255,255,255,0.12);--text:#E8E8ED;--text-dim:rgba(255,255,255,0.48);
+  --text-muted:rgba(255,255,255,0.28);--accent:#6C5CE7;--accent-light:#A855F7;
+  --radius-md:14px;
+}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+.terms-bg-glow{
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(ellipse 90% 55% at 15% 8%,rgba(108,92,231,.2),transparent 58%),
+    radial-gradient(ellipse 75% 50% at 92% 22%,rgba(168,85,247,.16),transparent 52%),
+    radial-gradient(ellipse 65% 45% at 48% 88%,rgba(0,210,160,.1),transparent 48%);
+  filter:blur(72px);opacity:.95;
+}
+body{background:var(--bg);color:var(--text);font-family:'Inter',-apple-system,sans-serif;line-height:1.7;position:relative;min-height:100vh}
+a{color:var(--accent-light);text-decoration:none;transition:color .3s}
+a:hover{color:#c084fc}
+.nav,.privacy-main,.site-footer{position:relative;z-index:1}
+
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:14px 0;
+  background:rgba(14,14,20,0.78);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(255,255,255,0.07);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:800px;margin:0 auto;padding:0 24px}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.nav-logo img{width:32px;height:32px;border-radius:8px}
+.nav-logo-text{font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text)}
+.nav-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.nav-back{font-size:13px;font-weight:500;color:var(--text-dim);display:inline-flex;align-items:center;gap:6px}
+.nav-back:hover{color:var(--text)}
+.nav-lang{
+  padding:5px 12px;border-radius:7px;font-size:11px;font-weight:600;
+  background:var(--surface);color:var(--text-dim);
+  border:1px solid var(--border-light);cursor:pointer;
+  transition:all .3s;font-family:'Inter',sans-serif;letter-spacing:0.5px;
+}
+.nav-lang:hover{background:rgba(255,255,255,0.07);color:var(--text)}
+
+.privacy-main{max-width:800px;margin:0 auto;padding:100px 24px 40px}
+
+.logo{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-0.03em;color:var(--text);margin-bottom:6px}
+.subtitle{font-size:14px;font-weight:600;color:var(--accent-light);margin-bottom:6px}
+.updated{font-size:13px;color:var(--text-muted);margin-bottom:40px}
+
+h2{font-size:17px;font-weight:700;margin-top:36px;margin-bottom:12px;color:var(--text)}
+h2:first-of-type{margin-top:0}
+h3{font-size:15px;font-weight:600;color:var(--text-dim);margin-top:20px;margin-bottom:8px}
+p,li{font-size:14px;color:var(--text-dim);line-height:1.8;margin-bottom:10px}
+ul{padding-left:0;margin-bottom:12px;list-style:none}
+ul li{padding:4px 0 4px 20px;position:relative}
+ul li::before{content:'';position:absolute;left:0;top:12px;width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.5}
+li{margin-bottom:6px}
+code{font-size:13px;background:rgba(255,255,255,0.06);padding:2px 6px;border-radius:4px}
+
+.highlight-box{
+  padding:18px 22px;border-radius:var(--radius-md);
+  background:rgba(108,92,231,.06);border:1px solid rgba(108,92,231,.15);
+  margin:16px 0;
+}
+.highlight-box p{font-size:14px;color:var(--accent-light);font-weight:500;line-height:1.7;margin-bottom:0}
+.contact-extra{margin-top:12px}
+
+.site-footer{
+  max-width:800px;margin:0 auto;padding:24px 24px 48px;
+  border-top:1px solid var(--border);
+  font-size:11px;color:var(--text-muted);line-height:1.65;text-align:center;
+}
+.content-block{display:none}
+.content-block.active{display:block}
+ol.steps{padding-left:0;margin:4px 0 14px;list-style:none;counter-reset:step}
+ol.steps li{counter-increment:step;padding:4px 0 4px 34px;position:relative}
+ol.steps li::before{content:counter(step);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:rgba(108,92,231,.18);color:var(--accent-light);font-size:12px;font-weight:700;line-height:22px;text-align:center}
+.ui{color:var(--text);font-weight:600}
+</style>
+</head>
+<body>
+
+<div class="terms-bg-glow" aria-hidden="true"></div>
+
+<nav class="nav privacy-nav">
+  <div class="nav-inner">
+    <a href="https://marshallbe.online/" class="nav-logo">
+      <img src="../assets/logo.png" alt="Marshall VPN">
+      <span class="nav-logo-text">Marshall</span>
+    </a>
+    <div class="nav-right">
+      <a href="https://marshallbe.online/" class="nav-back" id="privacyBackLink">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back to home</span>
+      </a>
+      <button type="button" class="nav-lang" onclick="togglePrivacyLang()" id="privacyLangBtn">RU</button>
+    </div>
+  </div>
+</nav>
+
+<main class="privacy-main">
+
+        <!-- ENGLISH -->
+        <div id="en" class="content-block active">
+            <div class="logo">Marshall VPN</div>
+            <div class="subtitle">Delete your account</div>
+            <div class="updated">Marshall Relay Limited · Last updated: December 12, 2026</div>
+
+            <div class="highlight-box">
+                <p>Marshall VPN works without registration. If you signed in — with Google on Android or with Apple on iPhone and iPad — to restore your purchased time on all your devices, you can delete that sign-in account at any time, in the app or by email.</p>
+            </div>
+
+            <h2>1. Delete your account in the app</h2>
+            <ol class="steps">
+                <li>Open Marshall VPN.</li>
+                <li>Tap the account icon at the top of the main screen. The <span class="ui">Account</span> screen opens.</li>
+                <li>Tap <span class="ui">Delete account</span>, then confirm with <span class="ui">Delete account</span>.</li>
+            </ol>
+            <p>Your sign-in account is deleted from our server immediately. The VPN keeps working on this device until your current access ends, but you will no longer be able to restore purchases on other devices.</p>
+
+            <h2>2. Request deletion without the app</h2>
+            <p>If you no longer have the app, email <a href="mailto:support@appmarshall.com?subject=Delete%20my%20Marshall%20VPN%20account">support@appmarshall.com</a> with the subject <strong>“Delete my Marshall VPN account”</strong>.</p>
+            <p>We don&apos;t store your name, email address or Google or Apple account details, so your email address alone doesn&apos;t tell us which account is yours. Please include anything that helps us find it — for example, the date and plan of a purchase and its Google Play or App Store order number. We may ask for more details before deleting. We delete the account within 30 days and confirm by email.</p>
+
+            <h2>3. What is deleted</h2>
+            <ul>
+                <li><strong>Sign-in account:</strong> the one-way hash of the identifier Google or Apple gave the app, the links between it and your devices&apos; accounts, your sign-in sessions, when it was created and last used, and records of paid time moved between your accounts. For Sign in with Apple we also revoke the app&apos;s access to your Apple ID.</li>
+                <li><strong>VPN account (on request by email):</strong> the account name and access keys, the type of access and when it ends, traffic totals, when it was last online and the app version it reported, and records of time added for ads or purchases. Delete the app first — otherwise it creates a new account the next time it starts.</li>
+                <li>Deleting the app removes everything it stored on your device.</li>
+            </ul>
+
+            <h2>4. What is kept</h2>
+            <ul>
+                <li>Backups of our account database are kept for up to 30 days and are then overwritten.</li>
+                <li>Records of your purchases stay with Google Play or the App Store under their own policies.</li>
+            </ul>
+            <p>More details are in our <a href="../privacy/">Privacy Policy</a>.</p>
+
+            <h2>5. Contact</h2>
+            <p>Email: <a href="mailto:support@appmarshall.com">support@appmarshall.com</a></p>
+            <p class="contact-extra">Marshall Relay Limited, Unit 2904–05, 29/F, Universal Trade Centre, 3 Arbuthnot Road, Central, Hong Kong</p>
+        </div>
+
+        <!-- RUSSIAN -->
+        <div id="ru" class="content-block">
+            <div class="logo">Marshall VPN</div>
+            <div class="subtitle">Удаление аккаунта</div>
+            <div class="updated">Marshall Relay Limited · Последнее обновление: 12 декабря 2026 г.</div>
+
+            <div class="highlight-box">
+                <p>Marshall VPN работает без регистрации. Если вы вошли — через Google на Android или через Apple на iPhone и iPad, — чтобы купленное время было на всех ваших устройствах, аккаунт входа можно удалить в любой момент: в приложении или по почте.</p>
+            </div>
+
+            <h2>1. Удаление в приложении</h2>
+            <ol class="steps">
+                <li>Откройте Marshall VPN.</li>
+                <li>Нажмите значок аккаунта вверху главного экрана — откроется экран <span class="ui">Аккаунт</span>.</li>
+                <li>Нажмите <span class="ui">Удалить аккаунт</span> и подтвердите кнопкой <span class="ui">Удалить аккаунт</span>.</li>
+            </ol>
+            <p>Аккаунт входа сразу удаляется с нашего сервера. VPN на этом устройстве продолжит работать до конца текущего доступа, но восстановить покупки на других устройствах будет нельзя.</p>
+
+            <h2>2. Запрос на удаление без приложения</h2>
+            <p>Если приложения у вас уже нет, напишите на <a href="mailto:support@appmarshall.com?subject=Delete%20my%20Marshall%20VPN%20account">support@appmarshall.com</a> с темой <strong>«Удалить мой аккаунт Marshall VPN»</strong>.</p>
+            <p>Мы не храним ваше имя, адрес почты и данные аккаунта Google или Apple, поэтому по одному адресу почты не понять, какой аккаунт ваш. Укажите в письме то, что поможет его найти, — например, дату и тариф покупки и номер заказа Google Play или App Store. Перед удалением мы можем попросить уточнения. Мы удаляем аккаунт в течение 30 дней и подтверждаем это письмом.</p>
+
+            <h2>3. Что удаляется</h2>
+            <ul>
+                <li><strong>Аккаунт входа:</strong> необратимый хеш идентификатора, который Google или Apple передали приложению, связи с аккаунтами ваших устройств, сеансы входа, даты создания и последнего использования, записи о переносе оплаченного времени между вашими аккаунтами. При входе через Apple мы также отзываем доступ приложения к вашему Apple ID.</li>
+                <li><strong>Аккаунт VPN (по запросу на почту):</strong> имя аккаунта и ключи доступа, вид доступа и срок его окончания, объём трафика, когда аккаунт был в сети и какую версию приложения сообщал, записи о времени за рекламу и покупки. Сначала удалите приложение — иначе при следующем запуске оно создаст новый аккаунт.</li>
+                <li>Удаление приложения стирает всё, что оно хранило на устройстве.</li>
+            </ul>
+
+            <h2>4. Что сохраняется</h2>
+            <ul>
+                <li>Резервные копии базы аккаунтов хранятся до 30 дней, затем перезаписываются.</li>
+                <li>Записи о покупках остаются у Google Play или App Store по их правилам.</li>
+            </ul>
+            <p>Подробнее — в нашей <a href="../privacy/">политике конфиденциальности</a>.</p>
+
+            <h2>5. Контакты</h2>
+            <p>Почта: <a href="mailto:support@appmarshall.com">support@appmarshall.com</a></p>
+            <p class="contact-extra">Marshall Relay Limited, Unit 2904–05, 29/F, Universal Trade Centre, 3 Arbuthnot Road, Central, Hong Kong</p>
+        </div>
+
+</main>
+
+<footer class="site-footer">
+    &copy; 2026 Marshall Relay Limited, Hong Kong S.A.R. All rights reserved.
+</footer>
+
+    <script>
+        var privacyLang = (function(){try{return localStorage.getItem('mvpn-lang')||'en';}catch(e){return'en';}})();
+        function applyPrivacyLang(l) {
+            privacyLang = l;
+            try{localStorage.setItem('mvpn-lang',l);}catch(e){}
+            document.querySelectorAll('.content-block').forEach(function (el) { el.classList.remove('active'); });
+            document.getElementById(l).classList.add('active');
+            var btn = document.getElementById('privacyLangBtn');
+            if (btn) btn.textContent = l === 'en' ? 'RU' : 'EN';
+            document.documentElement.lang = l;
+            document.title = l === 'ru' ? 'Marshall VPN — Удаление аккаунта' : 'Marshall VPN — Delete your account';
+            var back = document.getElementById('privacyBackLink');
+            if (back) {
+                var label = back.querySelector('span');
+                if (label) label.textContent = l === 'ru' ? 'На главную' : 'Back to home';
+            }
+        }
+        function togglePrivacyLang() { applyPrivacyLang(privacyLang === 'en' ? 'ru' : 'en'); }
+        applyPrivacyLang(privacyLang);
+    </script>
+</body>
+</html>
