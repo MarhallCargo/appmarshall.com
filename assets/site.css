@@ -178,6 +178,8 @@ h1,h2,h3{text-wrap:balance}
 .gallery-item img{width:100%;height:100%;max-width:none;object-fit:cover}
 .gallery--tall .gallery-item{height:410px;aspect-ratio:var(--ar,1320/2868);border-radius:18px}
 .gallery--wide .gallery-item{width:86%;aspect-ratio:16/9;border-radius:14px}
+/* A landscape shot inside a portrait gallery: as wide as the visible track, centred in the row */
+.gallery--tall .gallery-item--wide{height:auto;width:min(94%,888px);aspect-ratio:1300/600;align-self:center;border-radius:16px}
 .gallery-ui{display:none;align-items:center;gap:18px;margin-top:24px;padding-right:var(--pad)}
 .js .gallery-ui{display:flex}
 .js .gallery.is-static .gallery-ui{display:none}
@@ -210,6 +212,7 @@ h1,h2,h3{text-wrap:balance}
   .product-icon{width:60px;height:60px}
   .product-title{font-size:22px}
   .gallery--tall .gallery-item{height:360px;border-radius:16px}
+  .gallery--tall .gallery-item--wide{width:min(94%,780px);height:auto;border-radius:14px}
   .gallery--wide .gallery-item{width:84%;border-radius:12px}
   .gallery-ui{margin-top:20px}
 }
